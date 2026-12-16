@@ -34,7 +34,7 @@ I turn complex workflows into focused AI products. My work sits at the intersect
       <p><strong>An AI agent that lives inside your Obsidian vault.</strong></p>
       <p>Kraft Agent brings multi-model chat, vault-aware retrieval and editing, web search, conversation archiving and safe file operations to Obsidian. Backups, explicit confirmations and rollback make automation easier to trust.</p>
       <p>
-        <code>TypeScript</code> <code>LangChain</code> <code>Obsidian API</code> <code>Vite</code>
+        <code>TypeScript</code> <code>LangChain</code> <code>Obsidian API</code>
       </p>
       <p>
         <a href="https://github.com/yp1767134800-star/obsidian-kraft-agent"><strong>Explore the repository →</strong></a>
