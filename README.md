@@ -37,7 +37,7 @@ I turn complex workflows into focused AI products. My work sits at the intersect
         <code>TypeScript</code> <code>LangChain</code> <code>Obsidian API</code> <code>Vite</code>
       </p>
       <p>
-        <a href="https://github.com/yp1767134800-star/Kraft-Agent-obsidian-"><strong>Explore the repository →</strong></a>
+        <a href="https://github.com/yp1767134800-star/obsidian-kraft-agent"><strong>Explore the repository →</strong></a>
       </p>
     </td>
   </tr>
